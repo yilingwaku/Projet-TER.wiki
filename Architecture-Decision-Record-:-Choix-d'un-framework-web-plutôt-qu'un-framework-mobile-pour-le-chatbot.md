@@ -1,4 +1,6 @@
-# Titre : Choix d'un framework web plutôt qu'un framework mobile pour le chatbot
+# Architectural Decision Record (ADR)
+
+## Titre : Choix d'un framework web plutôt qu'un framework mobile pour le chatbot
 
 ### Contexte
 
