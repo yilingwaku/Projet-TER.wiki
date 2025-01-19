@@ -1,0 +1,1 @@
+# Pertinence de l'intégration d'une base de données pour un prototype d'agent conversationnel avec un LLM
