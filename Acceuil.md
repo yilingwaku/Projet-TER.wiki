@@ -51,31 +51,5 @@ Project description in English
 ## Liens
 
 - [Google drive](https://drive.google.com/drive/folders/1JEOdc0krI__xdzLw-yLSniLKJ48SE4SS?usp=drive_link).
-- Le prototype [Figma](https://drive.google.com/drive/folders/1JEOdc0krI__xdzLw-yLSniLKJ48SE4SS?usp=drive_link).
-- La présentation [Canva](https://drive.google.com/drive/folders/1JEOdc0krI__xdzLw-yLSniLKJ48SE4SS?usp=drive_link).
-
-
-
-
-### Google Drive
-Retrouvez la [documentation](https://drive.google.com/drive/folders/1JEOdc0krI__xdzLw-yLSniLKJ48SE4SS?usp=drive_link) liée au projet.
-
-### Architectural Decision Record
-Les décisions à propos de l'architecture du projet sont disponibles sur le [wiki du GitHub](https://github.com/yilingwaku/Projet-TER/wiki).
-
-### Endpoints
-Consultez la [documentation](docs/endpoints.md) pour plus de détails sur les routes disponibles pour les services.
-
-## Gestion
-### Trello
-Consultez le [suivi du projet](https://trello.com/invite/67f694473f7d3ed3cd7583ed/ATTI3e14e70c17ee6e8dc61fcd186b7bd01f0AEBEF0B) pour plus de détails sur les fonctionnalités, attributions et délais.
-
-### Figma
-Vous retrouverez ici les diffèrentes propositions de prototypes de l'interface pour l'application web.<br><br>
-Consultez le [prototype n°1](https://www.figma.com/design/bOfLwcAdD0OGfDwInZ7q42/todolist?node-id=0-1&t=YNuIGgAXkFNEhVJk-1).<br>
-Consultez le [prototype n°2](https://www.figma.com/design/ijzuRty4xbBLMVeleVlhWO/Untitled?node-id=0-1&p=f&t=ISRgsWjFg27VHsAU-0).<br>
-
-### Canva
-Retrouvez la [présentation](https://www.canva.com/design/DAGcXbwDMwI/WpMSW9hnY3FrsqgDGyFeUA/edit?utm_content=DAGcXbwDMwI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) du projet.
-
-## Sources
+- Le prototype [Figma](https://www.figma.com/design/bOfLwcAdD0OGfDwInZ7q42/todolist?node-id=0-1&t=YNuIGgAXkFNEhVJk-1).
+- La présentation [Canva](https://www.canva.com/design/DAGcXbwDMwI/WpMSW9hnY3FrsqgDGyFeUA/edit?utm_content=DAGcXbwDMwI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton).
