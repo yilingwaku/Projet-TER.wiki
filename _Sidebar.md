@@ -1,5 +1,5 @@
 # Sidebar
-## Home
+### Home
 - [Responsable](Home)
 - [Développeurs](Home)
 - [Résumé](Home)
