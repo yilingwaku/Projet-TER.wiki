@@ -34,6 +34,27 @@ Project description in English
 - In summary, this project enhances user safety and autonomy while streamlining risk management.
 
 ## Documentation
+- Le cahier des charges
+- Le cahier de recette
+- La conception détaillée/Plan de développement
+- Le manuel d'utilisation
+- Le manuel d'installation
+- Le plan de tests
+- La documentation interne
+- Le code source du programme
+- Le rapport du projet
+- Le résumé en français et en anglais
+- La video de démonstration
+- Le compte-rendu de réunion
+
+
+
+
+
+
+
+
+
 ### Google Drive
 Retrouvez la [documentation](https://drive.google.com/drive/folders/1JEOdc0krI__xdzLw-yLSniLKJ48SE4SS?usp=drive_link) liée au projet.
 
