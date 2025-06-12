@@ -2,7 +2,8 @@
 ### Home
 - [Responsables](Home)
 - [Développeurs](Home)
-- [Résumé](Home)
+- [Résumé en français](Home)
+- [Résumé en anglais](Home)
 
 ### Comptes-rendus de sessions
 
