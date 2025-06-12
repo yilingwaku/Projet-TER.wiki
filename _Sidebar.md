@@ -14,18 +14,18 @@
 
 
 ### Documentation
-- [Cahier des charges]()
-- [Cahier de recette]()
+- [Cahier des charges]() pas ok
+- [Cahier de recette]() pas ok
 - [Conception détaillée](https://trello.com/b/wVcsG16i/application)
-- [Manuel d'utilisation]()
+- [Manuel d'utilisation]() pas ok
 - [Manuel d'installation](https://github.com/yilingwaku/Projet-TER)
-- [Plan de tests]()
-- [Documentation interne]()
+- [Plan de tests]() pas ok
+- [Documentation interne]() pas ok
 - [Code source du programme](https://github.com/yilingwaku/Projet-TER)
-- [Rapport du projet]()
+- [Rapport du projet]() pas ok
 - [Résumé en français et en anglais](Home)
-- [Video de démonstration]()
-- [Compte-rendu de réunion]()
+- [Video de démonstration]() pas ok
+- [Compte-rendu de réunion]() pas ok
 
 ### Liens utiles
 - [Consignes](https://lig-membres.imag.fr/PPerso/membres/pellier/doku7ae7.html?id=teaching:projets:ter)
