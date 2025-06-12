@@ -1,8 +1,8 @@
 # Sidebar
 ## Home
-### [Responsable](Home)
-### [Développeurs](Home)
-### [Résumé](Home)
+- [Responsable](Home)
+- [Développeurs](Home)
+- [Résumé](Home)
 
 ## Documentation
 ### [Documentation](Documentation)
