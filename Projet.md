@@ -1,10 +1,4 @@
 #  Prototype d’agent conversationnel pour les séniors  
-**Membre du groupe**  
-- Valentin LUGINBÜHL
-- Jinyang ZHANG
-- Adrien ZOFFRANIERI
- 
-
 ---
 
 ## Résumé  
@@ -26,16 +20,3 @@ Project description in English
 - The technologies used encompass FastAPI, Pydantic, HTTPX, TypeScript/TSX, React, and Lucide for icons.
 - In summary, this project enhances user safety and autonomy while streamlining risk management.
 ---
-
-## Documents à rendre  
-1. Le cahier des charges  
-2. Le cahier de recette  
-3. La conception détaillée / Plan de développement  
-4. Le manuel d'utilisation  
-5. Le manuel d'installation  
-6. Le plan de tests  
-7. La documentation interne du code  
-8. Le code source du programme  
-9. Le rapport de projet  
-10. Le résumé en français et en anglais  
-11. La vidéo de démonstration  
