@@ -1,11 +1,11 @@
 # Sidebar
 ### Home
-- [Responsable](Home)
+- [Responsables](Home)
 - [Développeurs](Home)
 - [Résumé](Home)
 
 ### Documentation
-### [Documentation](Documentation)
+
 
 
 
