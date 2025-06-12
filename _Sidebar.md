@@ -14,7 +14,7 @@
 - [Plan de tests]() pas ok
 - [Documentation interne](https://github.com/yilingwaku/Projet-TER/tree/main/docs)
 - [Code source du programme](https://github.com/yilingwaku/Projet-TER)
-- [Rapport du projet]() pas ok
+- [Rapport du projet](https://docs.google.com/document/d/1QBsRtzo0BivZlbTpRmtTmpsOaWo2JYukYTMMqRlO2gk/edit?tab=t.0) 
 - [Résumé en français et en anglais](Home)
 - [Video de démonstration]() pas ok
 - [Compte-rendu de réunion](https://drive.google.com/drive/folders/13f9YvIJWkRPibDuu11HqSn7MaZjQ2yN5?dmr=1&ec=wgc-drive-globalnav-goto)
