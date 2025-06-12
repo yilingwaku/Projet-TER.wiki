@@ -7,7 +7,9 @@
 
 ### Comptes-rendus de sessions
 
-
+- [Session n°1 - 14/01/2025]()
+- [Session n°2 - 28/01/2025]()
+- [Session n°3 - 11/02/2025]()
 - [Itération n°1 - 06/05/2025]()
 - [Itération n°2 - 20/05/2025]()
 - [Itération n°3 - 10/06/2025]()
