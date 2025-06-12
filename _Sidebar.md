@@ -1,5 +1,6 @@
 # Sidebar
 ## Home
+### [Responsable](Home)
 ### [Résumé](Home)
 
 ## Documentation
