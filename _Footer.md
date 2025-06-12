@@ -1,1 +1,1 @@
-Sitomnia - 2025
+<div align="end">Sitomnia - 2025</div>
