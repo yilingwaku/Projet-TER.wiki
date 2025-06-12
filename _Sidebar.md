@@ -12,7 +12,7 @@
 - [Manuel d'utilisation]() pas ok
 - [Manuel d'installation](https://github.com/yilingwaku/Projet-TER)
 - [Plan de tests]() pas ok
-- [Documentation interne](https://github.com/yilingwaku/Projet-TER/tree/main/docs) en cours
+- [Documentation interne](https://github.com/yilingwaku/Projet-TER/tree/main/docs)
 - [Code source du programme](https://github.com/yilingwaku/Projet-TER)
 - [Rapport du projet]() pas ok
 - [Résumé en français et en anglais](Home)
