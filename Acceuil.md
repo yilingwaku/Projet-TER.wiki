@@ -50,9 +50,9 @@ Project description in English
 
 ## Liens
 
-- Google drive 
-- Figma
-- Canva
+- [Google drive](https://drive.google.com/drive/folders/1JEOdc0krI__xdzLw-yLSniLKJ48SE4SS?usp=drive_link).
+- Le prototype [Figma](https://drive.google.com/drive/folders/1JEOdc0krI__xdzLw-yLSniLKJ48SE4SS?usp=drive_link).
+- La présentation [Canva](https://drive.google.com/drive/folders/1JEOdc0krI__xdzLw-yLSniLKJ48SE4SS?usp=drive_link).
 
 
 
