@@ -1,6 +1,6 @@
 # Navigation
 ## Acceuil
-### [Acceuil](Acceuil#nom-de-la-section)
+### [Acceuil](Acceuil)
 
 ## Documentation
 ### [Documentation](Documentation)
