@@ -39,16 +39,3 @@ Project description in English
 9. Le rapport de projet  
 10. Le résumé en français et en anglais  
 11. La vidéo de démonstration  
-
----
-
-## Diaporama  
-
----
-
-## Compte-rendus des réunions  
-
----
-
-## Vidéos  
-
