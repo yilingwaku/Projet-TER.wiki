@@ -48,9 +48,11 @@ Project description in English
 - Le compte-rendu de réunion
 
 
+## Liens
 
-
-
+- Google drive 
+- Figma
+- Canva
 
 
 
