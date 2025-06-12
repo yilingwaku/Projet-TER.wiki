@@ -1,8 +1,8 @@
 #  Prototype d’agent conversationnel pour les séniors  
 **Membre du groupe**  
-- Valentin Lughinbul
-- Jinyang Zhang
-- Adrien Zoffranieri 
+- Valentin LUGINBÜHL
+- Jinyang ZHANG
+- Adrien ZOFFRANIERI
  
 
 ---
