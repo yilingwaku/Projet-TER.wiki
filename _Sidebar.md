@@ -2,6 +2,7 @@
 ### Home
 - [Responsables](Home)
 - [Développeurs](Home)
+- [Consignes](https://lig-membres.imag.fr/PPerso/membres/pellier/doku7ae7.html?id=teaching:projets:ter)
 - [Résumé](Home)
 
 ### Documentation
