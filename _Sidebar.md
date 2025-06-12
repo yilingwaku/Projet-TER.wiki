@@ -1,3 +1,3 @@
 # 🧭 Navigation
 
-- [🏠 Accueil](Home)
+## [🏠 Accueil](Home)
