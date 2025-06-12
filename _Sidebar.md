@@ -5,16 +5,6 @@
 - [Résumé en français](Home)
 - [Résumé en anglais](Home)
 
-### Comptes-rendus de sessions
-
-- [Session n°1 - 14/01/2025](Session_1)
-- [Session n°2 - 28/01/2025](Session_2)
-- [Session n°3 - 11/02/2025](Session_3)
-- [Itération n°1 - 06/05/2025](Iteration_1)
-- [Itération n°2 - 20/05/2025](Iteration_2)
-- [Itération n°3 - 10/06/2025](Iteration_3)
-
-
 ### Documentation
 - [Cahier des charges]() pas ok
 - [Cahier de recette]() pas ok
@@ -27,7 +17,7 @@
 - [Rapport du projet]() pas ok
 - [Résumé en français et en anglais](Home)
 - [Video de démonstration]() pas ok
-- [Compte-rendu de réunion]() pas ok
+- [Compte-rendu de réunion](https://drive.google.com/drive/folders/13f9YvIJWkRPibDuu11HqSn7MaZjQ2yN5?dmr=1&ec=wgc-drive-globalnav-goto)
 
 ### Liens utiles
 - [Consignes](https://lig-membres.imag.fr/PPerso/membres/pellier/doku7ae7.html?id=teaching:projets:ter)
