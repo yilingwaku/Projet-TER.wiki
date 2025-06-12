@@ -1,5 +1,5 @@
-# Navigation
-## Accueil
+# Sidebar
+## Home
 ### [Résumé](Home)
 
 ## Documentation
