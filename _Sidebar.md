@@ -1,3 +1,3 @@
-- [Accueil](Home)
+- [🔎 Accueil](Home)
 - [Introduction](Introduction)
 - [Guide de démarrage](Guide-de-démarrage)
