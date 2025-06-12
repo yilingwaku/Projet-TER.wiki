@@ -6,10 +6,10 @@
 - [Résumé en anglais](Home)
 
 ### Documentation
-- [Cahier des charges]() en cours
-- [Cahier de recette]() en cours
+- [Cahier des charges]() en cours...
+- [Cahier de recette]() en cours...
 - [Conception détaillée](https://trello.com/b/wVcsG16i/application)
-- [Manuel d'utilisation]() pas ok
+- [Manuel d'utilisation](https://docs.google.com/document/d/1ztBcbC7ieqfV7ZaBIBgLrtdligZEC5NQey2d6xSIPyY/edit?usp=drive_link) en cours...
 - [Manuel d'installation](https://github.com/yilingwaku/Projet-TER)
 - [Plan de tests]() pas ok
 - [Documentation interne](https://github.com/yilingwaku/Projet-TER/tree/main/docs)
