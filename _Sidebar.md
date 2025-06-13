@@ -6,18 +6,18 @@
 - [Résumé en anglais](Home)
 
 ### Documentation
-- [Cahier des charges]() pas ok
-- [Cahier de recette]() pas ok
-- [Conception détaillée](https://trello.com/b/wVcsG16i/application)
+- [Cahier des charges]() en cours...
+- [Cahier de recette]() en cours...
+- [Conception détaillée](https://trello.com/b/wVcsG16i/application) en cours...
 - [Manuel d'utilisation]() en cours...
-- [Manuel d'installation](https://github.com/yilingwaku/Projet-TER)
-- [Plan de tests]() pas ok
+- [Manuel d'installation](https://github.com/yilingwaku/Projet-TER) done
+- [Plan de tests]()
 - [Documentation interne](https://github.com/yilingwaku/Projet-TER/tree/main/docs)
 - [Code source du programme](https://github.com/yilingwaku/Projet-TER)
-- [Rapport du projet]() 
+- [Rapport du projet]() en cours...
 - [Résumé en français et en anglais](Home)
-- [Video de démonstration]() pas ok
-- [Compte-rendu de réunion]()
+- [Video de démonstration]()
+- [Compte-rendu de réunion]() en cours...
 
 ### Liens utiles
 - [Consignes](https://lig-membres.imag.fr/PPerso/membres/pellier/doku7ae7.html?id=teaching:projets:ter)
