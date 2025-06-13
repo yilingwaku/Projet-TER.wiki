@@ -14,7 +14,7 @@
 - [Plan de tests]()
 - [Documentation interne](https://github.com/yilingwaku/Projet-TER/tree/main/docs) done
 - [Code source du programme](https://github.com/yilingwaku/Projet-TER) done
-- [Rapport du projet]() in progress...
+- [Rapport du projet](https://docs.google.com/document/d/1QBsRtzo0BivZlbTpRmtTmpsOaWo2JYukYTMMqRlO2gk/edit?usp=drive_link) in progress...
 - [Résumé en français et en anglais](Home) done
 - [Video de démonstration]()
 - [Compte-rendu de réunion](https://drive.google.com/drive/folders/13f9YvIJWkRPibDuu11HqSn7MaZjQ2yN5) done
