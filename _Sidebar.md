@@ -2,8 +2,6 @@
 ### Home
 - [Responsables](Home)
 - [Développeurs](Home)
-- [Résumé en français](Home)
-- [Résumé en anglais](Home)
 
 ### Documentation
 - [Cahier des charges](https://docs.google.com/document/d/1pHFZm7s0knnUMpEr_R-XYLqYRgbka258NLj3IaYd8IY/edit?usp=drive_link) in progress...
