@@ -8,16 +8,16 @@
 ### Documentation
 - [Cahier des charges](https://docs.google.com/document/d/1pHFZm7s0knnUMpEr_R-XYLqYRgbka258NLj3IaYd8IY/edit?usp=drive_link) in progress...
 - [Cahier de recette](https://docs.google.com/document/d/1moUSeLRwxzdZ-7A4JOWmaIARuCTm2tGRgyHPU4-h93o/edit?usp=sharing) in progress...
-- [Conception détaillée](https://trello.com/b/wVcsG16i/application) done
-- [Manuel d'utilisation](https://docs.google.com/document/d/1ztBcbC7ieqfV7ZaBIBgLrtdligZEC5NQey2d6xSIPyY/edit?usp=drive_link) in progress...
-- [Manuel d'installation](https://github.com/yilingwaku/Projet-TER) done
+- [Conception détaillée](https://trello.com/b/wVcsG16i/application)
+- [Manuel d'utilisation](https://docs.google.com/document/d/1ztBcbC7ieqfV7ZaBIBgLrtdligZEC5NQey2d6xSIPyY/edit?usp=drive_link)
+- [Manuel d'installation](https://github.com/yilingwaku/Projet-TER)
 - [Plan de tests](https://docs.google.com/document/d/1fNM41GrOSnS92zUI_c1ax-1BFZOOQ4Znqy7j6nGJIW8/edit?usp=drive_link)
-- [Documentation interne](https://github.com/yilingwaku/Projet-TER/tree/main/docs) done
-- [Code source du programme](https://github.com/yilingwaku/Projet-TER) done
+- [Documentation interne](https://github.com/yilingwaku/Projet-TER/tree/main/docs)
+- [Code source du programme](https://github.com/yilingwaku/Projet-TER)
 - [Rapport du projet](https://docs.google.com/document/d/1QBsRtzo0BivZlbTpRmtTmpsOaWo2JYukYTMMqRlO2gk/edit?usp=drive_link) in progress...
-- [Résumé en français et en anglais](Home) done
-- [Video de démonstration]()
-- [Compte-rendu de réunion](https://drive.google.com/drive/folders/13f9YvIJWkRPibDuu11HqSn7MaZjQ2yN5) done
+- [Résumé en français et en anglais](Home)
+- [Video de démonstration]() in progress...
+- [Compte-rendu de réunion](https://drive.google.com/drive/folders/13f9YvIJWkRPibDuu11HqSn7MaZjQ2yN5)
 
 ### Liens utiles
 - [Consignes du projet](https://lig-membres.imag.fr/PPerso/membres/pellier/doku7ae7.html?id=teaching:projets:ter)
