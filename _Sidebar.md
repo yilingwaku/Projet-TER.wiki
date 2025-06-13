@@ -11,7 +11,7 @@
 - [Conception détaillée](https://trello.com/b/wVcsG16i/application)
 - [Manuel d'utilisation](https://docs.google.com/document/d/1ztBcbC7ieqfV7ZaBIBgLrtdligZEC5NQey2d6xSIPyY/edit?usp=drive_link)
 - [Manuel d'installation](https://github.com/yilingwaku/Projet-TER)
-- [Plan de tests](https://docs.google.com/document/d/1fNM41GrOSnS92zUI_c1ax-1BFZOOQ4Znqy7j6nGJIW8/edit?usp=drive_link)
+- [Plan de tests](https://docs.google.com/document/d/1fNM41GrOSnS92zUI_c1ax-1BFZOOQ4Znqy7j6nGJIW8/edit?usp=drive_link) in progress...
 - [Documentation interne](https://github.com/yilingwaku/Projet-TER/tree/main/docs)
 - [Code source du programme](https://github.com/yilingwaku/Projet-TER)
 - [Rapport du projet](https://docs.google.com/document/d/1QBsRtzo0BivZlbTpRmtTmpsOaWo2JYukYTMMqRlO2gk/edit?usp=drive_link) in progress...
