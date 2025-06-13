@@ -17,7 +17,7 @@
 - [Rapport du projet]() in progress...
 - [Résumé en français et en anglais](Home) done
 - [Video de démonstration]()
-- [Compte-rendu de réunion]() in progress...
+- [Compte-rendu de réunion](https://drive.google.com/drive/folders/13f9YvIJWkRPibDuu11HqSn7MaZjQ2yN5) done
 
 ### Liens utiles
 - [Consignes](https://lig-membres.imag.fr/PPerso/membres/pellier/doku7ae7.html?id=teaching:projets:ter)
