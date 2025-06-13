@@ -16,7 +16,7 @@
 - [Code source du programme](https://github.com/yilingwaku/Projet-TER)
 - [Rapport du projet](https://docs.google.com/document/d/1QBsRtzo0BivZlbTpRmtTmpsOaWo2JYukYTMMqRlO2gk/edit?usp=drive_link) in progress...
 - [Résumé en français et en anglais](Home)
-- [Video de démonstration](https://drive.google.com/file/d/1oUTeeddoFm4JCWVpr8UJzWSQwp9qQvRO/view?usp=drive_link)
+- [Video de démonstration](https://drive.google.com/file/d/1oUTeeddoFm4JCWVpr8UJzWSQwp9qQvRO/view?usp=sharing)
 - [Compte-rendu de réunion](https://drive.google.com/drive/folders/13f9YvIJWkRPibDuu11HqSn7MaZjQ2yN5)
 
 ### Liens utiles
