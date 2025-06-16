@@ -22,6 +22,6 @@
 - [Gestion de projet](https://trello.com/b/wVcsG16i/application)
 - [Google Drive](https://drive.google.com/drive/folders/1JEOdc0krI__xdzLw-yLSniLKJ48SE4SS?usp=sharing)
 - [Prototype Figma](https://www.figma.com/design/bOfLwcAdD0OGfDwInZ7q42/todolist?node-id=0-1&t=YNuIGgAXkFNEhVJk-1)
-- [Identité visuelle](https://drive.google.com/file/d/1nu_Zos0NOjZXHdvS4Y3fdx-zdBljD3nE/view?usp=drive_link)
+- [Identité visuelle](https://drive.google.com/file/d/1i1gGR9AJiUdfZb-7clN93EE9QF5GAxpX/view?usp=drive_link)
 - [Déploiement](http://valentinluginbuhl.fr:3000) /!\ serveur peu puissant
 - [Présentation Canva](https://www.canva.com/design/DAGqOfg4oHY/siq4FWYVnIxc3DKfiANhxg/edit?utm_content=DAGqOfg4oHY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) in progress...
