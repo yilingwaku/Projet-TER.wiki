@@ -23,5 +23,6 @@
 - [Google Drive](https://drive.google.com/drive/folders/1JEOdc0krI__xdzLw-yLSniLKJ48SE4SS?usp=sharing)
 - [Prototype Figma](https://www.figma.com/design/bOfLwcAdD0OGfDwInZ7q42/todolist?node-id=0-1&t=YNuIGgAXkFNEhVJk-1)
 - [Identité visuelle](https://drive.google.com/file/d/1i1gGR9AJiUdfZb-7clN93EE9QF5GAxpX/view?usp=drive_link)
+- [Changelog](https://github.com/yilingwaku/Projet-TER)
 - [Déploiement](http://valentinluginbuhl.fr:3000) /!\ serveur peu puissant
 - [Présentation Canva](https://www.canva.com/design/DAGcXbwDMwI/WpMSW9hnY3FrsqgDGyFeUA/edit)
